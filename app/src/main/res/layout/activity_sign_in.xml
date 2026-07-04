@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+            <ImageView
+                android:id="@+id/d_login"
+                android:layout_width="200dp"
+                android:layout_height="180dp"
+                android:background="@drawable/d_design"
+                android:textAlignment="center">
+
+            </ImageView>
+
+            <TextView
+                android:id="@+id/txtlogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Log in !"
+                android:textSize="35dp"
+                android:textStyle="bold"
+                android:layout_marginTop="80dp"
+                android:layout_marginLeft="20dp"
+                android:textColor="@color/white">
+
+            </TextView>
+
+
+            <EditText
+                android:id="@+id/username"
+                android:layout_width="310dp"
+                android:layout_height="40dp"
+                android:layout_below="@id/d_login"
+                android:layout_centerInParent="true"
+                android:layout_marginTop="40dp"
+                android:background="@drawable/d_user"
+                android:drawableLeft="@drawable/baseline_person_24"
+                android:drawablePadding="10dp"
+                android:hint="Enter Your phone number"
+                android:inputType="phone"
+                android:padding="10dp"
+                android:textColor="@color/black"
+                android:textSize="18dp"
+                android:textStyle="bold">
+
+            </EditText>
+
+
+            <EditText
+                android:id="@+id/password"
+                android:layout_width="310dp"
+                android:layout_height="40dp"
+                android:layout_below="@id/username"
+                android:layout_centerInParent="true"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/d_user"
+                android:drawableLeft="@drawable/baseline_info_24"
+                android:drawablePadding="10dp"
+                android:hint="Enter Your Password"
+                android:inputType="textPassword"
+                android:paddingLeft="10dp"
+                android:textColor="@color/black"
+                android:textSize="18dp"
+                android:textStyle="bold">
+
+
+            </EditText>
+
+            <TextView
+                android:id="@+id/f_password"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/password"
+                android:layout_centerInParent="true"
+                android:layout_marginTop="20dp"
+                android:text="Forget Password ?"
+                android:textColor="#178ABD">
+
+            </TextView>
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/login"
+                android:layout_width="260dp"
+                android:layout_height="40dp"
+                android:layout_below="@id/f_password"
+                android:layout_centerInParent="true"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/d_user"
+                android:backgroundTint="#3BA4F8"
+                android:hint="LogIn "
+                android:textAlignment="center"
+                android:textColor="@color/black"
+                android:textColorHint="@color/white"
+                android:textSize="20dp"
+                android:textStyle="bold">
+
+            </androidx.appcompat.widget.AppCompatButton>
+
+
+
+            <TextView
+                android:id="@+id/txtOR"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/login"
+                android:layout_centerInParent="true"
+                android:layout_marginTop="8dp"
+                android:text="OR"
+                android:textAlignment="center"
+                android:textColor="@color/black"
+                android:textSize="18dp"
+                android:textStyle="bold">
+
+            </TextView>
+
+
+
+            <LinearLayout
+                android:id="@+id/linear"
+                android:layout_marginTop="40dp"
+                android:layout_below="@id/login"
+                android:layout_width="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+
+                <ImageView
+                    android:id="@+id/google"
+                    android:layout_below="@id/login"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/google">
+
+                </ImageView>
+
+                <ImageView
+                    android:id="@+id/facebook"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="20dp"
+                    android:background="@drawable/facebook">
+                </ImageView>
+
+
+                <ImageView
+                    android:id="@+id/twiter"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="20dp"
+                    android:background="@drawable/twitter">
+                </ImageView>
+
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/txtCreate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/linear"
+                android:layout_centerInParent="true"
+                android:layout_marginTop="18dp"
+                android:text="Need an account ?"
+                android:textAlignment="center"
+                android:textColor="@color/black"
+                android:textSize="18dp"
+                android:textStyle="bold">
+
+            </TextView>
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/signup"
+                android:layout_width="260dp"
+                android:layout_height="40dp"
+                android:layout_below="@id/txtCreate"
+                android:layout_centerInParent="true"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/d_user"
+                android:backgroundTint="#3BA4F8"
+                android:hint="Sign Up "
+                android:textAlignment="center"
+                android:textColor="@color/black"
+                android:textColorHint="@color/white"
+                android:textSize="20dp"
+                android:textStyle="bold">
+
+            </androidx.appcompat.widget.AppCompatButton>
+        </RelativeLayout>
+    </ScrollView>
+</RelativeLayout>

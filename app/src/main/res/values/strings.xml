@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Easyfind</string>
+    <string name="title_activity_offer">offer</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+    <string name="title_activity_college">college</string>
+    <string name="title_activity_school">school</string>
+    <string name="title_activity_institute">institute</string>
+    <string name="title_activity_lodge">lodge</string>
+    <string name="title_activity_government_college">government_college</string>
+    <string name="title_activity_markham">markham</string>
+    <string name="title_activity_private_college">Private_college</string>
+    <string name="title_activity_private_details">Private_details</string>
+    <string name="title_activity_search">search</string>
+    <string name="title_activity_schools">schools</string>
+    <string name="title_activity_government_schools">Government_Schools</string>
+
+
+    <string-array name="search">
+        <item>Find </item>
+        <item>school</item>
+        <item>college</item>
+        <item>university</item>
+        <item>institute</item>
+        <item>lodge</item>
+
+    </string-array>
+
+
+    <string name="nav_open">Open</string>
+    <string name="nav_close">Close</string>
+
+
+</resources>

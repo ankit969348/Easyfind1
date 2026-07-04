@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350124765318",
+    "project_id": "easyfind-85bba",
+    "storage_bucket": "easyfind-85bba.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350124765318:android:f2b29940d47de330612107",
+        "android_client_info": {
+          "package_name": "com.example.easyfind1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeZdQKbU-la7n2qOPZwWFEEp-b22jA-lo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

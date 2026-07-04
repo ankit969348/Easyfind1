@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F4F1"
+    tools:context=".CollegeDetails">
+
+
+    <TextView
+        android:id="@+id/collegeName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Government Schools"
+        android:textSize="40dp"
+        android:layout_gravity="center"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="#ff0"
+        android:textColor="@color/purple_700"/>
+
+    <View
+        android:layout_width="wrap_content"
+        android:layout_height="5dp"
+        android:layout_marginBottom="15dp"
+        android:background="@color/purple_700"/>
+
+
+
+    <HorizontalScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/vbu"
+                android:layout_width="180dp"
+                android:layout_height="180dp"
+                android:background="@drawable/girl" />
+
+            <ImageView
+                android:id="@+id/school"
+                android:layout_width="180dp"
+                android:layout_height="180dp"
+                android:background="@drawable/zila"
+                android:layout_marginLeft="20dp"/>
+
+            <ImageView
+                android:id="@+id/lodge"
+                android:layout_width="180dp"
+                android:layout_height="180dp"
+                android:background="@drawable/strobert"
+                android:layout_marginLeft="20dp"/>
+
+            <ImageView
+                android:id="@+id/talent"
+                android:layout_width="180dp"
+                android:layout_height="180dp"
+                android:background="@drawable/hindu"
+                android:layout_marginLeft="20dp"/>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Available courses:-"
+                android:textSize="40dp"
+                android:textStyle="bold"
+                android:layout_margin="5dp"
+                android:textColor="@color/purple_700"/>
+
+
+
+            <TextView
+                android:id="@+id/descclg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="government college and is one of the constituents of the Vinoba Bhave University.
+  The college was established in 1974."
+                android:layout_marginLeft="15dp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="15dp"
+                android:textStyle="bold"
+                android:textSize="25dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Courses Offered: B.A., B.Com., BBA, B.Sc., BJMC, BTLP, BCA, B.Lib.Sc. and BMLT"
+                android:layout_marginLeft="15dp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="15dp"
+                android:textStyle="bold"
+                android:textSize="25dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Contact number: +91 6546 225772"
+                android:layout_marginLeft="15dp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="15dp"
+                android:textStyle="bold"
+                android:textSize="25dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Email: info markhamcollegehzb.co.in"
+
+                android:layout_marginLeft="15dp"
+                android:textColor="@color/purple_700"
+                android:layout_marginBottom="15dp"
+                android:textStyle="bold"
+                android:textSize="25dp"/>
+
+
+
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/download1"
+    android:layout_height="match_parent"
+    tools:context=".college">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="colleges"
+        android:background="#ff0"
+        android:gravity="center"
+        android:textColor="@color/purple_700"
+        android:textSize="40dp"
+        android:textStyle="bold" />
+
+      <View
+          android:layout_width="match_parent"
+          android:background="@color/purple_700"
+          android:layout_height="5dp"/>
+
+
+
+
+    <ImageView
+        android:id="@+id/government"
+        android:layout_width="wrap_content"
+        android:layout_height="200dp"
+        android:layout_margin="50dp"
+        android:background="@drawable/govcollege">
+
+    </ImageView>
+    <ImageView
+        android:id="@+id/private_college"
+        android:layout_width="wrap_content"
+        android:layout_height="200dp"
+        android:layout_margin="50dp"
+        android:background="@drawable/priv">
+
+    </ImageView>
+</LinearLayout>
+
+
+
+    <!--    <androidx.appcompat.widget.AppCompatButton-->
+<!--        android:id="@+id/government"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="150dp"-->
+<!--        android:layout_margin="50dp"-->
+<!--        android:gravity="center"-->
+<!--        android:background="@drawable/dresource"-->
+<!--        android:text="Government college/University"-->
+<!--        android:textColor="#ff0"-->
+<!--        android:textSize="35dp"-->
+<!--        android:textStyle="bold" />-->
+
+<!--   <androidx.appcompat.widget.AppCompatButton-->
+<!--        android:id="@+id/private_college"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="150dp"-->
+<!--        android:layout_margin="50dp"-->
+<!--       android:gravity="center"-->
+<!--       android:background="@drawable/dresource"-->
+<!--       android:text="private college/University"-->
+<!--        android:textColor="#ff0"-->
+<!--        android:textSize="35dp"-->
+<!--        android:textStyle="bold" />-->
+
+
+

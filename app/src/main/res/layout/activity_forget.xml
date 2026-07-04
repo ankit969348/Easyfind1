@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".forget">
+
+
+    <ImageView
+        android:id="@+id/d_login"
+        android:layout_width="200dp"
+        android:layout_height="180dp"
+        android:background="@drawable/d_design"
+        android:textAlignment="center">
+
+    </ImageView>
+
+    <TextView
+        android:id="@+id/txtlogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Forget"
+        android:textSize="35dp"
+        android:textStyle="bold"
+        android:layout_marginTop="40dp"
+        android:layout_marginLeft="5dp"
+        android:textColor="@color/white">
+
+    </TextView>
+
+    <TextView
+        android:id="@+id/txtlogin1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtlogin"
+        android:layout_marginLeft="3dp"
+        android:layout_marginTop="5dp"
+        android:text="Password!"
+        android:textColor="@color/white"
+        android:textSize="33dp"
+        android:textStyle="bold">
+
+    </TextView>
+
+    <EditText
+        android:id="@+id/forget_password"
+        android:layout_width="340dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/d_login"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/d_user"
+        android:drawablePadding="10dp"
+
+        android:ems="10"
+        android:hint="Enter Your phone no./email adress"
+        android:inputType="text"
+        android:maxLength="10"
+        android:padding="10dp"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:textStyle="bold">
+
+    </EditText>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/next"
+        android:layout_width="340dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/forget_password"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="60dp"
+        android:background="@drawable/d_user"
+        android:backgroundTint="#3BA4F8"
+        android:hint="Next "
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textColorHint="@color/white"
+        android:textSize="20dp"
+        android:textStyle="bold">
+
+    </androidx.appcompat.widget.AppCompatButton>
+
+
+
+
+
+</RelativeLayout>
